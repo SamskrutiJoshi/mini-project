@@ -1,0 +1,6 @@
+body { font-family: Arial, Helvetica, sans-serif; background:#f4f6fb; margin:0; }
+.container { max-width:800px; margin:40px auto; padding:20px; text-align:center; }
+.card { background:white; padding:20px; border-radius:10px; box-shadow:0 6px 18px rgba(0,0,0,0.06); }
+button { padding:8px 14px; border-radius:6px; border:none; background:#2563eb; color:white; cursor:pointer; }
+.result { margin-top:12px; color:#0b6623; font-size:20px; }
+.status { margin-top:16px; }
